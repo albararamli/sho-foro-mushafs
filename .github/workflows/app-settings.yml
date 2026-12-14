@@ -1,7 +1,7 @@
 # Copies the apps' signed settings files from the portal into this repository (tools/portal/pull_app_settings.py in the project).
 name: app settings
 on:
-  schedule: [{cron: '*/15 * * * *'}]
+  schedule: [{cron: '7,22,37,52 * * * *'}]
   workflow_dispatch:
 permissions: {contents: write}
 concurrency: app-settings
