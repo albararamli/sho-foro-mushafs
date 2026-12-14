@@ -1,0 +1,23 @@
+# Copies the apps' signed settings files from the portal into this repository (tools/portal/pull_app_settings.py in the project).
+name: app settings
+on:
+  schedule: [{cron: '*/15 * * * *'}]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: app-settings
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/pull_app_settings.py .
+      - run: |
+          git add app_*.json
+          git diff --cached --quiet && exit 0
+          git -c user.name=app-settings -c user.email=app-settings@users.noreply.github.com commit -qm "app settings"
+          git push -q
+      - run: python3 .github/archive_app_settings.py .
+        env:
+          IA_ACCESS: ${{ secrets.IA_ACCESS }}
+          IA_SECRET: ${{ secrets.IA_SECRET }}
