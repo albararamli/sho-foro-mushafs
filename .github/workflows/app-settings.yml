@@ -11,13 +11,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 .github/pull_app_settings.py .
+      - run: python3 .github/pull_app_settings.py . github
       - run: |
           git add app_*.json
           git diff --cached --quiet && exit 0
           git -c user.name=app-settings -c user.email=app-settings@users.noreply.github.com commit -qm "app settings"
           git push -q
-      - run: python3 .github/archive_app_settings.py .
+      - run: python3 .github/archive_app_settings.py
         env:
           IA_ACCESS: ${{ secrets.IA_ACCESS }}
           IA_SECRET: ${{ secrets.IA_SECRET }}
