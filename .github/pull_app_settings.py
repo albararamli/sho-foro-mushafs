@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Keeps a folder's copies of the apps' signed settings files as the portal has them: pull_app_settings.py FOLDER albara2|github
-Runs without the Mac (the user, 2026-12-14): by cron on albara2 (apps/quran/sets) and by GitHub Actions in the repository
-sho-foro-mushafs (.github/workflows/app-settings.yml). It needs no key or password: the files are public and carry the portal's
+Runs without the Mac (the user, 2026-12-14): by cron on albara2 (apps/quran/sets) and by push_app_settings.py there for the repository
+sho-foro-mushafs. It needs no key or password: the files are public and carry the portal's
 signature, checked here against the public keys before a copy is replaced. The portal down, or an answer that is not ours or is
 older: the copy stays as it is. Whether and how often it copies is chosen in the portal («تحديث النسخ», copies_ask.php). Prints the
 names of the files it changed."""
