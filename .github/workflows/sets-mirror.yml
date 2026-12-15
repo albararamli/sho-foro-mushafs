@@ -1,0 +1,20 @@
+# Makes this repository's release "sets" and the archive.org folder equal to albara2's sets folder: does the list albara2 wrote
+# in .github/mirror_todo.json (tools/portal/sync_mirrors.py there; .github/mirror_sets.py here). No key is kept on albara2.
+name: sets mirror
+on:
+  push: {branches: [main], paths: [.github/mirror_todo.json]}
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: sets-mirror
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/mirror_sets.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          IA_ACCESS: ${{ secrets.IA_ACCESS }}
+          IA_SECRET: ${{ secrets.IA_SECRET }}
