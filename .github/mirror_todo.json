@@ -1,5 +1,5 @@
 {
-"made": 1797915604,
+"made": 1797916503,
 "base": "https://albara2.ramli.net/apps/sho-foro-mushafs/releases/download/sets/",
 "tag": "sets",
 "item": "sho-foro-mushafs",
@@ -8,77 +8,89 @@
 "github": [
 {
 "name": "app_ios_net.ramli.albara.kharaz.p.json",
-"bytes": 218201,
-"sha256": "a56b1f9b97a90af5ad6169c18410212d5ed3a028c37ab79a7e60ded1d789560e",
-"md5": "1c078e5d63b73afc66de55a9ce7bdcfe"
+"bytes": 218381,
+"sha256": "6c881b416725c07f0999d9dab0994cf51271435b6052294863a7da5065695d51",
+"md5": "97db16304570b3d5ef826deef898fab1"
 },
 {
 "name": "app_android_net.ramli.albara.kharaz.p.json",
-"bytes": 218205,
-"sha256": "90315571de5fb7a7a3843c9ee7eee91e6969a94308cf0f2c017422f5323b3ec9",
-"md5": "1d3b930da26584b16ac85008d6741d3d"
+"bytes": 218385,
+"sha256": "7b343a8835c13be5b6f503d7689f43258c93ab4ee1481cb7baa67111a8478603",
+"md5": "1f1611f078a1933d724a1270b88c045c"
 },
 {
 "name": "app_ios_net.ramli.albara.jam.p.json",
-"bytes": 219410,
-"sha256": "ccfa47fc90a610129f07ac4424fe37a2c2fc47b94144f6f8375c5fefac650ac1",
-"md5": "3b7e2c4e6c8d97d5563d472a025a24de"
+"bytes": 219590,
+"sha256": "4be617a8aebe9aa259119c2ab4c51ad18f2b6333b900f6b24cf7c240113458e1",
+"md5": "ac49b17de8b61d24f85c3fd48aa50fc1"
 },
 {
 "name": "app_android_net.ramli.albara.jam.p.json",
-"bytes": 219414,
-"sha256": "b337f2123d80bd260525039d694f2f5849dda95d221a3f3330e419a40f3203f8",
-"md5": "89bd9335020e9dcbb633aec8f9820412"
+"bytes": 219594,
+"sha256": "de37c36688e2cb74165c035592f9b79f7b934694f4dd459634aea1aa24529db0",
+"md5": "a893d2f2e77e372b149979cba61e677a"
 },
 {
 "name": "app_ios_net.ramli.albara.sho.n.json",
-"bytes": 281040,
-"sha256": "183ec9d8f6c3be68f78dd2be709d33377afb9266bd516dec94617f6ecade37e9",
-"md5": "b19d4a14c9af25595c01e655c579c03b"
+"bytes": 281220,
+"sha256": "e87c899eaa90ebb0ac0721b5b6c6d3bc6f17916a0e61f531c7ac5e95443d7f74",
+"md5": "13c2b47da6d5e2c5f1e944e272e563ff"
 },
 {
 "name": "app_android_net.ramli.albara.sho.n.json",
-"bytes": 281044,
-"sha256": "e53374d3a0fcf42d12fec174a7c21743519ec07f03c0447d339f5a6fafae3cf3",
-"md5": "ecff98358e4dd869cba900b4a094ec40"
+"bytes": 281224,
+"sha256": "2c814b7e35d16171e162727a78c14abe9f6ff9359e51bbcc76edf993e7e4ac89",
+"md5": "cad6391e2a11cf0bcf2f270b74a135cd"
+},
+{
+"name": "hafs_times_shatri.json",
+"bytes": 1717206,
+"sha256": "696490e0874e71869d1a69d1ec3a5142244bcd1adc1ccaf97c38d1bc746921ab",
+"md5": "7b50ca22b5f058587c90cf891430fe54"
 }
 ],
 "archive": [
 {
 "name": "app_ios_net.ramli.albara.kharaz.p.json",
-"bytes": 218201,
-"sha256": "a56b1f9b97a90af5ad6169c18410212d5ed3a028c37ab79a7e60ded1d789560e",
-"md5": "1c078e5d63b73afc66de55a9ce7bdcfe"
+"bytes": 218381,
+"sha256": "6c881b416725c07f0999d9dab0994cf51271435b6052294863a7da5065695d51",
+"md5": "97db16304570b3d5ef826deef898fab1"
 },
 {
 "name": "app_android_net.ramli.albara.kharaz.p.json",
-"bytes": 218205,
-"sha256": "90315571de5fb7a7a3843c9ee7eee91e6969a94308cf0f2c017422f5323b3ec9",
-"md5": "1d3b930da26584b16ac85008d6741d3d"
+"bytes": 218385,
+"sha256": "7b343a8835c13be5b6f503d7689f43258c93ab4ee1481cb7baa67111a8478603",
+"md5": "1f1611f078a1933d724a1270b88c045c"
 },
 {
 "name": "app_ios_net.ramli.albara.jam.p.json",
-"bytes": 219410,
-"sha256": "ccfa47fc90a610129f07ac4424fe37a2c2fc47b94144f6f8375c5fefac650ac1",
-"md5": "3b7e2c4e6c8d97d5563d472a025a24de"
+"bytes": 219590,
+"sha256": "4be617a8aebe9aa259119c2ab4c51ad18f2b6333b900f6b24cf7c240113458e1",
+"md5": "ac49b17de8b61d24f85c3fd48aa50fc1"
 },
 {
 "name": "app_android_net.ramli.albara.jam.p.json",
-"bytes": 219414,
-"sha256": "b337f2123d80bd260525039d694f2f5849dda95d221a3f3330e419a40f3203f8",
-"md5": "89bd9335020e9dcbb633aec8f9820412"
+"bytes": 219594,
+"sha256": "de37c36688e2cb74165c035592f9b79f7b934694f4dd459634aea1aa24529db0",
+"md5": "a893d2f2e77e372b149979cba61e677a"
 },
 {
 "name": "app_ios_net.ramli.albara.sho.n.json",
-"bytes": 281040,
-"sha256": "183ec9d8f6c3be68f78dd2be709d33377afb9266bd516dec94617f6ecade37e9",
-"md5": "b19d4a14c9af25595c01e655c579c03b"
+"bytes": 281220,
+"sha256": "e87c899eaa90ebb0ac0721b5b6c6d3bc6f17916a0e61f531c7ac5e95443d7f74",
+"md5": "13c2b47da6d5e2c5f1e944e272e563ff"
 },
 {
 "name": "app_android_net.ramli.albara.sho.n.json",
-"bytes": 281044,
-"sha256": "e53374d3a0fcf42d12fec174a7c21743519ec07f03c0447d339f5a6fafae3cf3",
-"md5": "ecff98358e4dd869cba900b4a094ec40"
+"bytes": 281224,
+"sha256": "2c814b7e35d16171e162727a78c14abe9f6ff9359e51bbcc76edf993e7e4ac89",
+"md5": "cad6391e2a11cf0bcf2f270b74a135cd"
+},
+{
+"name": "hafs_times_shatri.json",
+"bytes": 1717206,
+"sha256": "696490e0874e71869d1a69d1ec3a5142244bcd1adc1ccaf97c38d1bc746921ab",
+"md5": "7b50ca22b5f058587c90cf891430fe54"
 }
 ]
 },
