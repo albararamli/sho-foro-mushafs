@@ -1,18 +1,11 @@
 {
-"made": 1798201803,
+"made": 1798206303,
 "base": "https://albara2.ramli.net/apps/sho-foro-mushafs/releases/download/sets/",
 "tag": "sets",
 "item": "sho-foro-mushafs",
 "folder": "releases/download/sets/",
 "put": {
-"github": [
-{
-"name": "files.json",
-"bytes": 60453,
-"sha256": "69f550c7eabc4d295da1b06fe935f5eb5f09872e8ec908907bfd95efda34e1e9",
-"md5": "ec6afb948648391a8b9b41116dff8fb3"
-}
-],
+"github": [],
 "archive": [
 {
 "name": "files.json",
