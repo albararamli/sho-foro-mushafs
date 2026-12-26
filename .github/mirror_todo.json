@@ -1,18 +1,11 @@
 {
-"made": 1798288203,
+"made": 1798292703,
 "base": "https://albara2.ramli.net/apps/sho-foro-mushafs/releases/download/sets/",
 "tag": "sets",
 "item": "sho-foro-mushafs",
 "folder": "releases/download/sets/",
 "put": {
-"github": [
-{
-"name": "files.json",
-"bytes": 61127,
-"sha256": "b6ba6fe0a5cdf9be097b8424f8e157880ff04c324fe1cb438e96ad9915af9d20",
-"md5": "59739604f7fc3aaea6ff26828d91f639"
-}
-],
+"github": [],
 "archive": [
 {
 "name": "app_ios_net.ramli.albara.kharaz.p.json",
@@ -31,12 +24,6 @@
 "bytes": 222921,
 "sha256": "fda1c492282ff8abb609624ae1a793cde254bacefe1d28905817ae8d1300ee88",
 "md5": "84228a02f276d5f2babda2795552a29f"
-},
-{
-"name": "app_ios_net.ramli.albara.sho.n.json",
-"bytes": 285072,
-"sha256": "e9b32062c04f5e4cee04ca1cce2d0b246ae033df8b42adf12d269939dbcc756f",
-"md5": "029c8739e531487ad6b663f2a832a6b7"
 },
 {
 "name": "app_android_net.ramli.albara.sho.n.json",
