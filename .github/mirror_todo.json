@@ -1,5 +1,5 @@
 {
-"made": 1798283703,
+"made": 1798288203,
 "base": "https://albara2.ramli.net/apps/sho-foro-mushafs/releases/download/sets/",
 "tag": "sets",
 "item": "sho-foro-mushafs",
@@ -7,46 +7,10 @@
 "put": {
 "github": [
 {
-"name": "app_ios_net.ramli.albara.kharaz.p.json",
-"bytes": 221711,
-"sha256": "d5bec0d553d07d384e4d0d020219af14328f00188cf59f661d061cb846f65a49",
-"md5": "0defb2c81fba25ac4f5559785607b95d"
-},
-{
-"name": "app_android_net.ramli.albara.kharaz.p.json",
-"bytes": 221715,
-"sha256": "8c04775d05e06e5f62c97d0c28cb0921cb86ecc9611a68c5a4b3174d32127948",
-"md5": "e31eea070f29907065aec1b147b9a83a"
-},
-{
-"name": "app_ios_net.ramli.albara.jam.p.json",
-"bytes": 222921,
-"sha256": "fda1c492282ff8abb609624ae1a793cde254bacefe1d28905817ae8d1300ee88",
-"md5": "84228a02f276d5f2babda2795552a29f"
-},
-{
-"name": "app_android_net.ramli.albara.jam.p.json",
-"bytes": 222925,
-"sha256": "d32975bb82c302fe0305331d44e3c1827d98672384ab79c846dbd789be5d6fa9",
-"md5": "13d53d6717ea090a58cda079dea12698"
-},
-{
-"name": "app_ios_net.ramli.albara.sho.n.json",
-"bytes": 285072,
-"sha256": "e9b32062c04f5e4cee04ca1cce2d0b246ae033df8b42adf12d269939dbcc756f",
-"md5": "029c8739e531487ad6b663f2a832a6b7"
-},
-{
-"name": "app_android_net.ramli.albara.sho.n.json",
-"bytes": 285076,
-"sha256": "0b3dafe4110c7f64d05cd94ca811b9b443a3fe06ed32d5b14f9db177aa5b65b8",
-"md5": "de319231bed385c83ac3886e7dd41f37"
-},
-{
-"name": "hafs_times2_ydosari.json",
-"bytes": 429977,
-"sha256": "55a1f13ce84f5e7e1c30b98d45ccc280eb1f94a556afebe8c661f704cd173a37",
-"md5": "1e80a059d41bd6beeb36d4757317321d"
+"name": "files.json",
+"bytes": 61127,
+"sha256": "b6ba6fe0a5cdf9be097b8424f8e157880ff04c324fe1cb438e96ad9915af9d20",
+"md5": "59739604f7fc3aaea6ff26828d91f639"
 }
 ],
 "archive": [
@@ -69,12 +33,6 @@
 "md5": "84228a02f276d5f2babda2795552a29f"
 },
 {
-"name": "app_android_net.ramli.albara.jam.p.json",
-"bytes": 222925,
-"sha256": "d32975bb82c302fe0305331d44e3c1827d98672384ab79c846dbd789be5d6fa9",
-"md5": "13d53d6717ea090a58cda079dea12698"
-},
-{
 "name": "app_ios_net.ramli.albara.sho.n.json",
 "bytes": 285072,
 "sha256": "e9b32062c04f5e4cee04ca1cce2d0b246ae033df8b42adf12d269939dbcc756f",
@@ -85,6 +43,12 @@
 "bytes": 285076,
 "sha256": "0b3dafe4110c7f64d05cd94ca811b9b443a3fe06ed32d5b14f9db177aa5b65b8",
 "md5": "de319231bed385c83ac3886e7dd41f37"
+},
+{
+"name": "files.json",
+"bytes": 61127,
+"sha256": "b6ba6fe0a5cdf9be097b8424f8e157880ff04c324fe1cb438e96ad9915af9d20",
+"md5": "59739604f7fc3aaea6ff26828d91f639"
 },
 {
 "name": "hafs_times2_ydosari.json",
