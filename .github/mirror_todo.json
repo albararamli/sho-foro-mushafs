@@ -1,5 +1,5 @@
 {
-"made": 1798301703,
+"made": 1798302603,
 "base": "https://albara2.ramli.net/apps/sho-foro-mushafs/releases/download/sets/",
 "tag": "sets",
 "item": "sho-foro-mushafs",
@@ -7,42 +7,54 @@
 "put": {
 "github": [
 {
-"name": "qalun3_times2_naehi.json",
-"bytes": 228335,
-"sha256": "73fae2b1000a86c3e1bd7d43b8428ecb4f2675ddae75aa41a73eaf5831ef075a",
-"md5": "20c10cf2d519a77b0d84947edf9c3184"
+"name": "hafs_times_jaber.json",
+"bytes": 1714126,
+"sha256": "2681eb249b4903d311923be290b0553d9ec137555a89f63ce35ce4d2cbc781a9",
+"md5": "5abd058956d5393c122f2852bc85e9d8"
 },
 {
-"name": "hafs_times_ajmi.json",
-"bytes": 1714450,
-"sha256": "a014619ee86991e057ca720404466da7721a52dbc172c7c9111436ff015ea2bc",
-"md5": "7fcc005edc0c4b83215417ac18f3203c"
+"name": "hafs_times_qatami.json",
+"bytes": 1715316,
+"sha256": "bdb277d5c0c33133ed9fe147e1f1674f5cd2aa1282f4d48c097467e4987c54f6",
+"md5": "2adb8bf0aa50fd911cd016b98ba107cb"
 },
 {
-"name": "hafs_times_husary.json",
-"bytes": 1750013,
-"sha256": "3c5f0ac77cd3f1bd33986afcba45b0e260099c60e9291f65985657eb0b44bf30",
-"md5": "54da1d60aad1abed1500920e18443bde"
+"name": "hafs_times_minshawi.json",
+"bytes": 1722103,
+"sha256": "218fd97e944d108940c84823ba1db08f0c1ea13ee0f32b2d9a80105713bf10fd",
+"md5": "3523770809d2581836473134b4cdeff4"
+},
+{
+"name": "hafs_times_ayyub.json",
+"bytes": 1731543,
+"sha256": "bca71140d4d01655922961d2a7571d73681f1675c4ed8d55df8fae0b982f44bb",
+"md5": "97211760cf6c75ebb74aa9c5f3adc043"
 }
 ],
 "archive": [
 {
-"name": "qalun3_times2_naehi.json",
-"bytes": 228335,
-"sha256": "73fae2b1000a86c3e1bd7d43b8428ecb4f2675ddae75aa41a73eaf5831ef075a",
-"md5": "20c10cf2d519a77b0d84947edf9c3184"
+"name": "hafs_times_jaber.json",
+"bytes": 1714126,
+"sha256": "2681eb249b4903d311923be290b0553d9ec137555a89f63ce35ce4d2cbc781a9",
+"md5": "5abd058956d5393c122f2852bc85e9d8"
 },
 {
-"name": "hafs_times_ajmi.json",
-"bytes": 1714450,
-"sha256": "a014619ee86991e057ca720404466da7721a52dbc172c7c9111436ff015ea2bc",
-"md5": "7fcc005edc0c4b83215417ac18f3203c"
+"name": "hafs_times_qatami.json",
+"bytes": 1715316,
+"sha256": "bdb277d5c0c33133ed9fe147e1f1674f5cd2aa1282f4d48c097467e4987c54f6",
+"md5": "2adb8bf0aa50fd911cd016b98ba107cb"
 },
 {
-"name": "hafs_times_husary.json",
-"bytes": 1750013,
-"sha256": "3c5f0ac77cd3f1bd33986afcba45b0e260099c60e9291f65985657eb0b44bf30",
-"md5": "54da1d60aad1abed1500920e18443bde"
+"name": "hafs_times_minshawi.json",
+"bytes": 1722103,
+"sha256": "218fd97e944d108940c84823ba1db08f0c1ea13ee0f32b2d9a80105713bf10fd",
+"md5": "3523770809d2581836473134b4cdeff4"
+},
+{
+"name": "hafs_times_ayyub.json",
+"bytes": 1731543,
+"sha256": "bca71140d4d01655922961d2a7571d73681f1675c4ed8d55df8fae0b982f44bb",
+"md5": "97211760cf6c75ebb74aa9c5f3adc043"
 }
 ]
 },
