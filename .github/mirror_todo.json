@@ -1,54 +1,11 @@
 {
-"made": 1798275603,
+"made": 1798280103,
 "base": "https://albara2.ramli.net/apps/sho-foro-mushafs/releases/download/sets/",
 "tag": "sets",
 "item": "sho-foro-mushafs",
 "folder": "releases/download/sets/",
 "put": {
-"github": [
-{
-"name": "app_ios_net.ramli.albara.kharaz.p.json",
-"bytes": 221591,
-"sha256": "02d6d492df752907f8e5b8f242f12f4c0c24f570506407a13f477fb7671d7552",
-"md5": "6e4dfacdf2c9a4f741d434a1c5f08ca5"
-},
-{
-"name": "app_android_net.ramli.albara.kharaz.p.json",
-"bytes": 221595,
-"sha256": "d8d03ae38039cb07e9edd1eac3c1516c38b4f4b5ec1f1585a929b10006cbf55a",
-"md5": "97f42fba43ba0189c8a82d7c6d8a1369"
-},
-{
-"name": "app_ios_net.ramli.albara.jam.p.json",
-"bytes": 222801,
-"sha256": "07c9b86c487d64054358960974bb71b65724bdc3d8ea9cb30edfa9c4357f7b87",
-"md5": "c50cfcb556f9835ea95fd80d2d56f112"
-},
-{
-"name": "app_android_net.ramli.albara.jam.p.json",
-"bytes": 222805,
-"sha256": "65400fb6af2a62a6a442f648df3a59b9bfa9b3f5a1ba6106d6a324e01b63818e",
-"md5": "21d3d4c672a42321b2ba0a28857877bb"
-},
-{
-"name": "app_ios_net.ramli.albara.sho.n.json",
-"bytes": 284952,
-"sha256": "ae3d9a713406c0656768ce8a241ae7719316181fd78e1c9c65609d60336c6e7f",
-"md5": "4462c7733d99e76472a9a6927134a715"
-},
-{
-"name": "app_android_net.ramli.albara.sho.n.json",
-"bytes": 284956,
-"sha256": "a6846e444b3bd4ea3b79934f9e31e885de55914087b217676def1246a30c19b6",
-"md5": "cace15c64a79d3acc22f3ae91d514c6e"
-},
-{
-"name": "hafs_times_abdulbasit.json",
-"bytes": 1725929,
-"sha256": "210362b1e4002d1a99852d97c0e656b63452e853fcf8cbfc033ce00ad6f283c7",
-"md5": "ec08605bf564c069a5a1264e55756a87"
-}
-],
+"github": [],
 "archive": [
 {
 "name": "app_ios_net.ramli.albara.kharaz.p.json",
@@ -75,22 +32,10 @@
 "md5": "21d3d4c672a42321b2ba0a28857877bb"
 },
 {
-"name": "app_ios_net.ramli.albara.sho.n.json",
-"bytes": 284952,
-"sha256": "ae3d9a713406c0656768ce8a241ae7719316181fd78e1c9c65609d60336c6e7f",
-"md5": "4462c7733d99e76472a9a6927134a715"
-},
-{
 "name": "app_android_net.ramli.albara.sho.n.json",
 "bytes": 284956,
 "sha256": "a6846e444b3bd4ea3b79934f9e31e885de55914087b217676def1246a30c19b6",
 "md5": "cace15c64a79d3acc22f3ae91d514c6e"
-},
-{
-"name": "hafs_times_abdulbasit.json",
-"bytes": 1725929,
-"sha256": "210362b1e4002d1a99852d97c0e656b63452e853fcf8cbfc033ce00ad6f283c7",
-"md5": "ec08605bf564c069a5a1264e55756a87"
 },
 {
 "name": "ink_n_sho31.zip",
