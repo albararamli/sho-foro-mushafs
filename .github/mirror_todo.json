@@ -1,5 +1,5 @@
 {
-"made": 1798374603,
+"made": 1798382703,
 "base": "https://albara2.ramli.net/apps/sho-foro-mushafs/releases/download/sets/",
 "tag": "sets",
 "item": "sho-foro-mushafs",
@@ -7,18 +7,66 @@
 "put": {
 "github": [
 {
-"name": "files.json",
-"bytes": 62601,
-"sha256": "d428af919652ece39a591e4a47438ce3463acbfbdf076cf3c433e4b70548b282",
-"md5": "1107d7f766349cb2921007407a7c9be2"
+"name": "qalun3_times_fahd.json",
+"bytes": 1712819,
+"sha256": "6e52645a491e7a1f1efb74458c4005530bf45a23f8c82f2114b7c0cd47058369",
+"md5": "0c99d27bb206b342fb9ea51fe57ffc0b"
+},
+{
+"name": "qalun3_times_aalm.json",
+"bytes": 1715474,
+"sha256": "078f84fcd454461194ad00498bcc5148cf99b92454fc11ad15466191bba550a2",
+"md5": "712b0554654203701451427598756b60"
+},
+{
+"name": "qalun3_times_fdyl.json",
+"bytes": 1717106,
+"sha256": "5978e14b5c5b8b44cff7975eb2db9cac25a0992761eebd7bfc11dd27bb823127",
+"md5": "cbed20bb1de845023310e426f33e4dde"
+},
+{
+"name": "qalun3_times_zrwq.json",
+"bytes": 1720698,
+"sha256": "3cbd8d3be8a1b7db26f8b3919152160acb07d231b4d5ae85c03a3d17cd4b1cf7",
+"md5": "9c661f17b4dea641b57478c46b92986a"
+},
+{
+"name": "qalun3_times_qariou.json",
+"bytes": 1722697,
+"sha256": "ef66f10f4e89f23bd67a027867f64f922d97d1564b1c36022abd47018d9c5c5e",
+"md5": "7b42f9e212a7947e0cdd82cdee9e304b"
 }
 ],
 "archive": [
 {
-"name": "files.json",
-"bytes": 62601,
-"sha256": "d428af919652ece39a591e4a47438ce3463acbfbdf076cf3c433e4b70548b282",
-"md5": "1107d7f766349cb2921007407a7c9be2"
+"name": "qalun3_times_fahd.json",
+"bytes": 1712819,
+"sha256": "6e52645a491e7a1f1efb74458c4005530bf45a23f8c82f2114b7c0cd47058369",
+"md5": "0c99d27bb206b342fb9ea51fe57ffc0b"
+},
+{
+"name": "qalun3_times_aalm.json",
+"bytes": 1715474,
+"sha256": "078f84fcd454461194ad00498bcc5148cf99b92454fc11ad15466191bba550a2",
+"md5": "712b0554654203701451427598756b60"
+},
+{
+"name": "qalun3_times_fdyl.json",
+"bytes": 1717106,
+"sha256": "5978e14b5c5b8b44cff7975eb2db9cac25a0992761eebd7bfc11dd27bb823127",
+"md5": "cbed20bb1de845023310e426f33e4dde"
+},
+{
+"name": "qalun3_times_zrwq.json",
+"bytes": 1720698,
+"sha256": "3cbd8d3be8a1b7db26f8b3919152160acb07d231b4d5ae85c03a3d17cd4b1cf7",
+"md5": "9c661f17b4dea641b57478c46b92986a"
+},
+{
+"name": "qalun3_times_qariou.json",
+"bytes": 1722697,
+"sha256": "ef66f10f4e89f23bd67a027867f64f922d97d1564b1c36022abd47018d9c5c5e",
+"md5": "7b42f9e212a7947e0cdd82cdee9e304b"
 }
 ]
 },
