@@ -1,5 +1,5 @@
 {
-"made": 1798693203,
+"made": 1798694103,
 "base": "https://albara2.ramli.net/apps/sho-foro-mushafs/releases/download/sets/",
 "tag": "sets",
 "item": "sho-foro-mushafs",
@@ -7,42 +7,102 @@
 "put": {
 "github": [
 {
-"name": "qalun3_times2_dokali.json",
-"bytes": 381399,
-"sha256": "7994190f81edbac0f1522119bc1cd0e45a3f9671dca73994220b648533a98798",
-"md5": "0291e3bdf2201ac6d83817accae60b54"
+"name": "hafs_times2_hrifai.json",
+"bytes": 177327,
+"sha256": "03543579c595e3eef4056c9bfe0ce653b9857a8e0c7e80a9c39faff0a36999e2",
+"md5": "976dd72f1bbf56d7af677d1021c4efd6"
 },
 {
-"name": "hafs_times2_ajmi.json",
-"bytes": 572923,
-"sha256": "f9e3a9c2d1e9e2b071e9715cb23decd002247572cac92e237bba64a54c80e694",
-"md5": "e95be9475ce23077c4de5989154ab815"
+"name": "hafs_times2_budair.json",
+"bytes": 250325,
+"sha256": "ee1facf5e05706c12ecdbaf8b34aa05fe473c40803e85322fbcf63051f74937a",
+"md5": "0ef5b56f9a17b86d770660fa1cac8e9f"
 },
 {
-"name": "hafs_times2_abkar.json",
-"bytes": 668022,
-"sha256": "e90178bf7ee18ee62852f6dc92eff76ea75025e69f33676bb37fbf15f546e413",
-"md5": "f331c8abf5dd869760d8ecd325cb559b"
+"name": "hafs_times2_ghamdi.json",
+"bytes": 307490,
+"sha256": "529965ea0e1d42b1d6612fceec1f17a3c14affee500ec83372897621fb6168a7",
+"md5": "ff501c22aa3f2fc8cf60ca2ef7440267"
+},
+{
+"name": "hafs_times2_ayyub.json",
+"bytes": 376030,
+"sha256": "1707649238bf8c2e835720b67bb5295154669dfa27948774ec64a6e7e339ce47",
+"md5": "212734b35bd369b70d708d1aed9027a4"
+},
+{
+"name": "hafs_times2_baleela.json",
+"bytes": 390928,
+"sha256": "813a75d9cd5c33cccd99e7fcb2da66e54ec32e34026e663ca39ee99c4351bf74",
+"md5": "f80b9369041a62e62cf4e73601ed06fc"
+},
+{
+"name": "hafs_times2_basfar.json",
+"bytes": 468770,
+"sha256": "cb5f09e628f46e0d9a6a0ad8338a9ed11698ad7f5b36e2c7fe18c69af2fdf549",
+"md5": "1f449d825f08542bdc5f67688b4bd548"
+},
+{
+"name": "hafs_times2_buayjan.json",
+"bytes": 489069,
+"sha256": "f0ffe253db58c753cb31c5f5cbf0071fe0b58b776dbdc63c7280d88ceeda68e0",
+"md5": "959418d553669fc9d9128b3320e1bdfe"
+},
+{
+"name": "hafs_times2_hudhaifi.json",
+"bytes": 502268,
+"sha256": "12b1bf0367a30ce06b4f9768496500503f26e8b0dc5013767f6447810e882d15",
+"md5": "093c02c5619c698b6d08d9f503529afc"
 }
 ],
 "archive": [
 {
-"name": "qalun3_times2_dokali.json",
-"bytes": 381399,
-"sha256": "7994190f81edbac0f1522119bc1cd0e45a3f9671dca73994220b648533a98798",
-"md5": "0291e3bdf2201ac6d83817accae60b54"
+"name": "hafs_times2_hrifai.json",
+"bytes": 177327,
+"sha256": "03543579c595e3eef4056c9bfe0ce653b9857a8e0c7e80a9c39faff0a36999e2",
+"md5": "976dd72f1bbf56d7af677d1021c4efd6"
 },
 {
-"name": "hafs_times2_ajmi.json",
-"bytes": 572923,
-"sha256": "f9e3a9c2d1e9e2b071e9715cb23decd002247572cac92e237bba64a54c80e694",
-"md5": "e95be9475ce23077c4de5989154ab815"
+"name": "hafs_times2_budair.json",
+"bytes": 250325,
+"sha256": "ee1facf5e05706c12ecdbaf8b34aa05fe473c40803e85322fbcf63051f74937a",
+"md5": "0ef5b56f9a17b86d770660fa1cac8e9f"
 },
 {
-"name": "hafs_times2_abkar.json",
-"bytes": 668022,
-"sha256": "e90178bf7ee18ee62852f6dc92eff76ea75025e69f33676bb37fbf15f546e413",
-"md5": "f331c8abf5dd869760d8ecd325cb559b"
+"name": "hafs_times2_ghamdi.json",
+"bytes": 307490,
+"sha256": "529965ea0e1d42b1d6612fceec1f17a3c14affee500ec83372897621fb6168a7",
+"md5": "ff501c22aa3f2fc8cf60ca2ef7440267"
+},
+{
+"name": "hafs_times2_ayyub.json",
+"bytes": 376030,
+"sha256": "1707649238bf8c2e835720b67bb5295154669dfa27948774ec64a6e7e339ce47",
+"md5": "212734b35bd369b70d708d1aed9027a4"
+},
+{
+"name": "hafs_times2_baleela.json",
+"bytes": 390928,
+"sha256": "813a75d9cd5c33cccd99e7fcb2da66e54ec32e34026e663ca39ee99c4351bf74",
+"md5": "f80b9369041a62e62cf4e73601ed06fc"
+},
+{
+"name": "hafs_times2_basfar.json",
+"bytes": 468770,
+"sha256": "cb5f09e628f46e0d9a6a0ad8338a9ed11698ad7f5b36e2c7fe18c69af2fdf549",
+"md5": "1f449d825f08542bdc5f67688b4bd548"
+},
+{
+"name": "hafs_times2_buayjan.json",
+"bytes": 489069,
+"sha256": "f0ffe253db58c753cb31c5f5cbf0071fe0b58b776dbdc63c7280d88ceeda68e0",
+"md5": "959418d553669fc9d9128b3320e1bdfe"
+},
+{
+"name": "hafs_times2_hudhaifi.json",
+"bytes": 502268,
+"sha256": "12b1bf0367a30ce06b4f9768496500503f26e8b0dc5013767f6447810e882d15",
+"md5": "093c02c5619c698b6d08d9f503529afc"
 }
 ]
 },
