@@ -1,5 +1,5 @@
 {
-"made": 1798691403,
+"made": 1798692303,
 "base": "https://albara2.ramli.net/apps/sho-foro-mushafs/releases/download/sets/",
 "tag": "sets",
 "item": "sho-foro-mushafs",
@@ -7,150 +7,138 @@
 "put": {
 "github": [
 {
-"name": "qalun3_times2_qariou.json",
-"bytes": 7708,
-"sha256": "6eee365089d92cf6bce02e1c14715e2c4702ea9575faea27ff3aa293774f01fc",
-"md5": "05ce195a414861b36bf2efdc62987e90"
+"name": "app_ios_net.ramli.albara.kharaz.p.json",
+"bytes": 210487,
+"sha256": "4975b8f1c2a89290a135eea1698edfc9b786e72573a4c6f7c948f32cd5d25649",
+"md5": "d3266ae764b7e47e9ed355c786bbe7d3"
 },
 {
-"name": "qalun3_times2_fdyl.json",
-"bytes": 86669,
-"sha256": "c673762e20a84fdcff86021043c80c9364dd46e6e983e9c569cb31586512910d",
-"md5": "ae6ca57b6498f584cd38eda8afa77723"
+"name": "app_android_net.ramli.albara.kharaz.p.json",
+"bytes": 210491,
+"sha256": "aa640747c19542d339aa5c448b3d3f22d8308be9af58dbdba3f9acb3118a058b",
+"md5": "cd952dc58233b6e73597f60aaa0aabf1"
 },
 {
-"name": "qalun3_times2_moaz.json",
-"bytes": 142867,
-"sha256": "e78e2eab316cf627c13a883a0d9a3733988c86f620d8b0df5162f52fbdea2c3b",
-"md5": "afc9d9743ce69a9954e55efc49e24d1c"
+"name": "app_ios_net.ramli.albara.jam.p.json",
+"bytes": 211697,
+"sha256": "12ec5ac54608fcf3b68da7372fee32515c8f176f30ede285ef5ad735f9ddfc90",
+"md5": "29718a908eb0b6739c1ebdf1b9e4bf6c"
 },
 {
-"name": "hafs_times2_tunaiji.json",
-"bytes": 156300,
-"sha256": "7ef1f392a6247a44116c69fc3c94c24825e7fb05271f27e0b8d5edbafd4f5e3d",
-"md5": "9fd4f0b6b4371e80b2c341c836ef8885"
+"name": "app_android_net.ramli.albara.jam.p.json",
+"bytes": 211701,
+"sha256": "3d115928a465adbcd02975092a04a755e65878859fa64faa31bea4ddc85bb66e",
+"md5": "a7790ab9afc173f20f3d62c0d4f1fe5b"
 },
 {
-"name": "hafs_times2_abdulbasit.json",
-"bytes": 180183,
-"sha256": "beff576f4158d027c094f4277ba49463e5fb6c787510cea36066c867c2fb2e43",
-"md5": "72d779dea098730ffe3ef35cda5343d2"
+"name": "app_ios_net.ramli.albara.sho.n.json",
+"bytes": 274354,
+"sha256": "48c5436ad7bd9863228bdae36af72bcc040b9eef425f34274fcc28660de41eac",
+"md5": "edfe1dac7ca50bb78a6d4f5f645be924"
 },
 {
-"name": "hafs_times2_shuraim.json",
-"bytes": 200778,
-"sha256": "d216979cc612073fb4a08e0934374840a4fd16ce7301dd535c69fbfb4f1e178b",
-"md5": "1ba202d6d5e89162456a5a8bdb36324b"
+"name": "app_android_net.ramli.albara.sho.n.json",
+"bytes": 274358,
+"sha256": "dae98f971433bd4f2709cfb899cb4142a335e2e7bfe547759cb02a330f46abdb",
+"md5": "4eeff11ce1fb907d48c03a5fa47c4e50"
 },
 {
-"name": "qalun3_times2_srajab.json",
-"bytes": 215970,
-"sha256": "c138e045f41e714950a6a98c6c9392930ddd0c0923f23c680acc56675e3b0ab0",
-"md5": "3ae5ce79933bfaa700a2e73064313d02"
+"name": "hafs_times2_husary.json",
+"bytes": 120255,
+"sha256": "8726d498dda2b8fb3a461c5b7539e1671d4dcd252b53eb289897ea5f7422222c",
+"md5": "6405a11e67a70558c57d40048462aeb3"
 },
 {
-"name": "qalun3_times2_fahd.json",
-"bytes": 264894,
-"sha256": "4a37813069de950c66aad1fbe66f7fa78878fce0dbbc361a860d5633ec414a8f",
-"md5": "0d218a2ffe3c5abdcaad8e1cb72a9fb7"
+"name": "qalun3_times2_husary.json",
+"bytes": 157193,
+"sha256": "276b65df10190e8558ea2681b4d9ad105daecb5b07be182475531673fe6944b2",
+"md5": "7a8b170ee2cb7ecda2a8c77111d74ae1"
 },
 {
-"name": "qalun3_times2_aalm.json",
-"bytes": 284743,
-"sha256": "3852cdc02874d34fee4b8593ff2ca9ba8e0f45d11c1814a115f3342c84b43a12",
-"md5": "d6ce9dca85a047370c0fe4668891281c"
+"name": "qalun3_times2_naehi.json",
+"bytes": 228758,
+"sha256": "2e5116a2868928f529d5e423d12d777bd39de17832145509f365408d3145a1be",
+"md5": "caf182cb221ae4967fa08d1d00c045d7"
 },
 {
-"name": "qalun3_times2_saltani.json",
-"bytes": 433458,
-"sha256": "14a3862d15ccf01e0593393ebaa6d91565a73bdee2ffc57360a8f4f943a531b6",
-"md5": "f2252b2cb3ad006a8b78ddafa45958c4"
+"name": "hafs_times2_afasy.json",
+"bytes": 317726,
+"sha256": "928f625a96379e634b6a11aedde61038f2b44ad1c484ed931f66e2a03d201bf7",
+"md5": "0198f604df24b0b438f779567cf21947"
 },
 {
-"name": "qalun3_times2_oqaryo.json",
-"bytes": 480812,
-"sha256": "fe4f586d9e0d227bd11074219d118957619fd7e636bd963826b19ecab747368c",
-"md5": "e22a3c3608f0a29a83718a2ba36a5b0a"
-},
-{
-"name": "qalun3_times_fahd.json",
-"bytes": 1712821,
-"sha256": "efb1b75b8875c100cbd9cf01e78b74745a9755f5bf3b5f590a48470675707a72",
-"md5": "deff61cb2955d136502ad7656d59b750"
+"name": "hafs_times2_ydosari.json",
+"bytes": 430146,
+"sha256": "83517fbb0e597dfb599bab4eebb4c75034bb858eca76def0ea4cbfd537f26ed2",
+"md5": "cacf718f5e88873cadeb177eb40c0f9f"
 }
 ],
 "archive": [
 {
-"name": "qalun3_times2_qariou.json",
-"bytes": 7708,
-"sha256": "6eee365089d92cf6bce02e1c14715e2c4702ea9575faea27ff3aa293774f01fc",
-"md5": "05ce195a414861b36bf2efdc62987e90"
+"name": "app_ios_net.ramli.albara.kharaz.p.json",
+"bytes": 210487,
+"sha256": "4975b8f1c2a89290a135eea1698edfc9b786e72573a4c6f7c948f32cd5d25649",
+"md5": "d3266ae764b7e47e9ed355c786bbe7d3"
 },
 {
-"name": "qalun3_times2_fdyl.json",
-"bytes": 86669,
-"sha256": "c673762e20a84fdcff86021043c80c9364dd46e6e983e9c569cb31586512910d",
-"md5": "ae6ca57b6498f584cd38eda8afa77723"
+"name": "app_android_net.ramli.albara.kharaz.p.json",
+"bytes": 210491,
+"sha256": "aa640747c19542d339aa5c448b3d3f22d8308be9af58dbdba3f9acb3118a058b",
+"md5": "cd952dc58233b6e73597f60aaa0aabf1"
 },
 {
-"name": "qalun3_times2_moaz.json",
-"bytes": 142867,
-"sha256": "e78e2eab316cf627c13a883a0d9a3733988c86f620d8b0df5162f52fbdea2c3b",
-"md5": "afc9d9743ce69a9954e55efc49e24d1c"
+"name": "app_ios_net.ramli.albara.jam.p.json",
+"bytes": 211697,
+"sha256": "12ec5ac54608fcf3b68da7372fee32515c8f176f30ede285ef5ad735f9ddfc90",
+"md5": "29718a908eb0b6739c1ebdf1b9e4bf6c"
 },
 {
-"name": "hafs_times2_tunaiji.json",
-"bytes": 156300,
-"sha256": "7ef1f392a6247a44116c69fc3c94c24825e7fb05271f27e0b8d5edbafd4f5e3d",
-"md5": "9fd4f0b6b4371e80b2c341c836ef8885"
+"name": "app_android_net.ramli.albara.jam.p.json",
+"bytes": 211701,
+"sha256": "3d115928a465adbcd02975092a04a755e65878859fa64faa31bea4ddc85bb66e",
+"md5": "a7790ab9afc173f20f3d62c0d4f1fe5b"
 },
 {
-"name": "hafs_times2_abdulbasit.json",
-"bytes": 180183,
-"sha256": "beff576f4158d027c094f4277ba49463e5fb6c787510cea36066c867c2fb2e43",
-"md5": "72d779dea098730ffe3ef35cda5343d2"
+"name": "app_ios_net.ramli.albara.sho.n.json",
+"bytes": 274354,
+"sha256": "48c5436ad7bd9863228bdae36af72bcc040b9eef425f34274fcc28660de41eac",
+"md5": "edfe1dac7ca50bb78a6d4f5f645be924"
 },
 {
-"name": "hafs_times2_shuraim.json",
-"bytes": 200778,
-"sha256": "d216979cc612073fb4a08e0934374840a4fd16ce7301dd535c69fbfb4f1e178b",
-"md5": "1ba202d6d5e89162456a5a8bdb36324b"
+"name": "app_android_net.ramli.albara.sho.n.json",
+"bytes": 274358,
+"sha256": "dae98f971433bd4f2709cfb899cb4142a335e2e7bfe547759cb02a330f46abdb",
+"md5": "4eeff11ce1fb907d48c03a5fa47c4e50"
 },
 {
-"name": "qalun3_times2_srajab.json",
-"bytes": 215970,
-"sha256": "c138e045f41e714950a6a98c6c9392930ddd0c0923f23c680acc56675e3b0ab0",
-"md5": "3ae5ce79933bfaa700a2e73064313d02"
+"name": "hafs_times2_husary.json",
+"bytes": 120255,
+"sha256": "8726d498dda2b8fb3a461c5b7539e1671d4dcd252b53eb289897ea5f7422222c",
+"md5": "6405a11e67a70558c57d40048462aeb3"
 },
 {
-"name": "qalun3_times2_fahd.json",
-"bytes": 264894,
-"sha256": "4a37813069de950c66aad1fbe66f7fa78878fce0dbbc361a860d5633ec414a8f",
-"md5": "0d218a2ffe3c5abdcaad8e1cb72a9fb7"
+"name": "qalun3_times2_husary.json",
+"bytes": 157193,
+"sha256": "276b65df10190e8558ea2681b4d9ad105daecb5b07be182475531673fe6944b2",
+"md5": "7a8b170ee2cb7ecda2a8c77111d74ae1"
 },
 {
-"name": "qalun3_times2_aalm.json",
-"bytes": 284743,
-"sha256": "3852cdc02874d34fee4b8593ff2ca9ba8e0f45d11c1814a115f3342c84b43a12",
-"md5": "d6ce9dca85a047370c0fe4668891281c"
+"name": "qalun3_times2_naehi.json",
+"bytes": 228758,
+"sha256": "2e5116a2868928f529d5e423d12d777bd39de17832145509f365408d3145a1be",
+"md5": "caf182cb221ae4967fa08d1d00c045d7"
 },
 {
-"name": "qalun3_times2_saltani.json",
-"bytes": 433458,
-"sha256": "14a3862d15ccf01e0593393ebaa6d91565a73bdee2ffc57360a8f4f943a531b6",
-"md5": "f2252b2cb3ad006a8b78ddafa45958c4"
+"name": "hafs_times2_afasy.json",
+"bytes": 317726,
+"sha256": "928f625a96379e634b6a11aedde61038f2b44ad1c484ed931f66e2a03d201bf7",
+"md5": "0198f604df24b0b438f779567cf21947"
 },
 {
-"name": "qalun3_times2_oqaryo.json",
-"bytes": 480812,
-"sha256": "fe4f586d9e0d227bd11074219d118957619fd7e636bd963826b19ecab747368c",
-"md5": "e22a3c3608f0a29a83718a2ba36a5b0a"
-},
-{
-"name": "qalun3_times_fahd.json",
-"bytes": 1712821,
-"sha256": "efb1b75b8875c100cbd9cf01e78b74745a9755f5bf3b5f590a48470675707a72",
-"md5": "deff61cb2955d136502ad7656d59b750"
+"name": "hafs_times2_ydosari.json",
+"bytes": 430146,
+"sha256": "83517fbb0e597dfb599bab4eebb4c75034bb858eca76def0ea4cbfd537f26ed2",
+"md5": "cacf718f5e88873cadeb177eb40c0f9f"
 }
 ]
 },
